@@ -1,9 +1,12 @@
-VLČÍ DUŠE – WEBOVÉ SOUBORY
+VLČÍ DUŠE – HOTOVÁ PLOCHÁ VERZE
 
-Obsahuje úvodní stránku, vstupní upozornění 18+, šest hlavních sekcí a ukázkové samostatné texty.
+Všechny soubory patří přímo do kořene GitHub repozitáře.
+Nevytvářej podsložky css, js, images ani texty.
 
-NAHRÁNÍ NA GITHUB: Rozbal ZIP a nahraj OBSAH složky vlci-duse-web (index.html, css, js, texty a další HTML stránky) do kořene repozitáře.
+Hlavní soubor: index.html
+Společný vzhled: style.css
+Interakce: site.js
+Obrázky: forest-hero.png a card-01.jpg až card-06.jpg
 
-DŮLEŽITÉ: Brána 18+ je pouze čestné potvrzení věku, nikoli skutečné ověření věku. Potvrzení se ukládá v prohlížeči.
-
-PŘIDÁVÁNÍ TEXTŮ: Zatím jde o statický web. Nový text se přidává jako HTML soubor do složky texty a odkaz na něj se doplní na příslušnou tematickou stránku. Pro pohodlné publikování bez editace HTML bude potřeba později přidat redakční systém.
+Všechny odkazy jsou nastavené na soubory v jedné společné složce.
+Pro Cloudflare Pages ponech jako výstupní adresář kořen repozitáře.
